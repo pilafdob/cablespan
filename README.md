@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="#quick-start">Quick start</a> · <a href="#features">Features</a> · <a href="#you-stay-in-control">Control</a> · <a href="#how-it-works">How it works</a> · <a href="PRIVACY.md">Privacy</a>
+  <a href="#quick-start">Quick start</a> · <a href="#features">Features</a> · <a href="#you-stay-in-control">Control</a> · <a href="#how-it-works">How it works</a> · <a href="PRIVACY.md">Privacy</a> · <a href="https://pilafdob.github.io/cablespan/">Website</a>
 </p>
 
 <p align="center">
